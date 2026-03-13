@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69b11b09a2f35d645caf4d4a_6b5f9da3-790d-4cf6-9519-f6c13f6f472e",
+  "id": "Tickets_Admin_Logic",
+  "unpublishedCollection": {
+    "name": "Admin_Logic",
+    "pageId": "Tickets",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

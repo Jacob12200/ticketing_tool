@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "69b11b09a2f35d645caf4d4a_760ccd60-8cc4-4a41-8794-a524d97e5dbb",
+  "id": "Raise Ticket_JS_Logic",
+  "unpublishedCollection": {
+    "name": "JS_Logic",
+    "pageId": "Raise Ticket",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

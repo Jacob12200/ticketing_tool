@@ -1,0 +1,50 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "bottomRow": 58,
+  "defaultOptionValue": "Low",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "options"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "c4h94v3u3q",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Priority",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 0,
+  "mobileBottomRow": 58,
+  "mobileLeftColumn": 18,
+  "mobileRightColumn": 58,
+  "mobileTopRow": 50,
+  "needsErrorInfo": false,
+  "options": "[\n  { \"label\": \"Low\", \"value\": \"Low\" },\n  { \"label\": \"Medium\", \"value\": \"Medium\" },\n  { \"label\": \"High\", \"value\": \"High\" }\n]",
+  "originalBottomRow": 58,
+  "originalTopRow": 50,
+  "parentColumnSpace": 6.38916015625,
+  "parentId": "8hdtkui65h",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "shouldScroll": false,
+  "shouldTruncate": false,
+  "showMarksLabel": true,
+  "sliderSize": "m",
+  "topRow": 50,
+  "type": "CATEGORY_SLIDER_WIDGET",
+  "version": 1,
+  "widgetId": "rlm4gzop45",
+  "widgetName": "sel_priority"
+}

@@ -1,0 +1,5 @@
+Priority: {{sel_priority.value}} Category: {{sel_category.value}} 
+Customer Details:
+Name: {{inp_name.text}} Email: {{inp_email.text}} 
+Description:
+{{inp_description.text}}
