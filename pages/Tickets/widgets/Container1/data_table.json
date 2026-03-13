@@ -42,7 +42,7 @@
     "step": 62,
     "task": 245
   },
-  "columnUpdatedAt": 1773216904376,
+  "columnUpdatedAt": 1773389784250,
   "defaultPageSize": 0,
   "defaultSelectedRowIndex": "0",
   "delimiter": ",",
@@ -526,7 +526,7 @@
       "allowSameOptionsInNewRow": true,
       "cellBackground": "",
       "columnType": "number",
-      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"TicketID\"])) : TicketID })()}}",
+      "computedValue": "{{(() => { const tableData = data_table.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"TicketID\"])) : currentRow[\"TicketID\"] })()}}",
       "currencyCode": "USD",
       "decimals": 0,
       "enableFilter": true,

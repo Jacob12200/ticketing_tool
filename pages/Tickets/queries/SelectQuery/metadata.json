@@ -77,9 +77,7 @@
           "data": {
             "children": [
               {
-                "condition": "EQ",
-                "key": "TicketID",
-                "value": "{{inp_search.text}}"
+                "condition": "LT"
               }
             ],
             "condition": "AND"
@@ -159,11 +157,7 @@
       "name": "Untitled datasource 2",
       "pluginId": "google-sheets-plugin"
     },
-    "dynamicBindingPathList": [
-      {
-        "key": "formData.where.data.children[0].value"
-      }
-    ],
+    "dynamicBindingPathList": [],
     "name": "SelectQuery",
     "pageId": "Tickets",
     "runBehaviour": "AUTOMATIC",
